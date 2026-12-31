@@ -10,7 +10,7 @@
     "mode": "periodic",
     "intervalMinutes": 180,
     "streamCount": 5,
-    "activeVideoId": "FS7IPxmfEms",
+    "activeVideoId": "hWWFQd9aMvc",
     "startUtcDate": "2026-07-03",
     "fallbackAfterFailures": 2,
     "retryWaitMs": 45000
@@ -280,24 +280,36 @@
     }
   ],
   "diagnostics": {
-    "lastRunAt": "2026-12-31T03:00:31.000Z",
+    "lastRunAt": "2026-12-31T06:00:31.000Z",
     "lastSuccessAt": "2026-12-09T06:00:20.000Z",
-    "consecutiveFailures": 175,
+    "consecutiveFailures": 176,
     "activeStrategy": "embed_retry",
     "nextStrategy": "embed_retry",
-    "testedVideoId": "FS7IPxmfEms",
-    "testedLabel": "直播1",
+    "testedVideoId": "hWWFQd9aMvc",
+    "testedLabel": "直播2",
     "ok": false,
-    "reason": "capture_failed",
-    "message": "截图失败，已保留上次成功图片：Attempted to use detached Frame '7D3A2C00691F583CFF892D8618897D8E'.",
-    "lastError": "Attempted to use detached Frame '7D3A2C00691F583CFF892D8618897D8E'.",
-    "debugFile": null,
+    "reason": "image_too_small_or_blank",
+    "message": "截图太小或疑似黑屏，已保护不覆盖旧图：captured image rejected: 14669 bytes",
+    "lastError": "captured image rejected: 14669 bytes",
+    "debugFile": "debug/last-failed.jpg",
     "attempts": [
       {
         "strategy": "embed_retry",
         "ok": false,
-        "error": "Attempted to use detached Frame '7D3A2C00691F583CFF892D8618897D8E'.",
-        "reason": "capture_failed"
+        "imageSize": 14669,
+        "reason": "image_too_small_or_blank",
+        "samples": [
+          {
+            "phase": "initial",
+            "waitMs": 65000,
+            "imageSize": 14669
+          },
+          {
+            "phase": "retry",
+            "waitMs": 45000,
+            "imageSize": 14669
+          }
+        ]
       }
     ]
   }
